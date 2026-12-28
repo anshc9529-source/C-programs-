@@ -1,0 +1,22 @@
+#include<stdio.h>
+#include<conio.h>
+int main(int argc, char *argv[])
+{int a;
+printf("ENTER A NUMBER FROM 1 TO 7");
+scanf("%d",&a);
+ if(a==1)
+{printf ("ITS MONDAY");}
+if(a==2)
+{printf ("ITS TUESDAY");}
+if(a==3)
+{printf ("ITS WEDNESDAY");}
+if(a==4)
+{printf ("ITS THURSDAY");}
+if(a==5)
+{printf ("ITS FRIDAY");}
+if(a==6)
+{printf ("ITS SATURDAY");}
+if(a==7)
+{printf ("ITS SUNDAY");}
+return 0;
+}
