@@ -1,0 +1,9 @@
+#include <stdio.h>
+#include <conio.h>
+int main(void)
+{
+    char message[] = "Welcome";
+
+    printf("String: %s\n", message);
+    return 0;
+}
